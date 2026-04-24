@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Data Automation</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* --- KANEKI BACKGROUND --- */
+            background-image: url('/static/bg.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            /* ------------------------- */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            /* Slight transparency so the background shows through */
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            text-align: center;
+            width: 100%;
+            max-width: 500px;
+        }
+        h1 {
+            color: #1a1a1a;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+        .upload-area {
+            border: 2px dashed #007bff;
+            background-color: rgba(248, 251, 255, 0.9);
+            padding: 40px 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        .upload-area p {
+            margin: 0 0 15px 0;
+            font-size: 16px;
+        }
+        input[type="file"] {
+            font-size: 14px;
+        }
+        .btn-process {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .btn-process:hover {
+            background-color: #0056b3;
+        }
+        .history-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #6c757d;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .history-link:hover {
+            color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Sales Data Automation</h1>
+        <form action="/upload" method="POST" enctype="multipart/form-data">
+            <div class="upload-area">
+                <p>Drag and Drop your <strong>ventes.csv</strong> here</p>
+                <input type="file" name="file" accept=".csv" required>
+            </div>
+            <button type="submit" class="btn-process">Process Data</button>
+        </form>
+        <a href="/history" class="history-link">📂 View History</a>
+    </div>
+</body>
+</html>

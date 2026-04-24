@@ -1,0 +1,5 @@
+body { font-family: sans-serif; background-color: #f4f4f9; display: flex; justify-content: center; padding: 50px; }
+.container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 400px; text-align: center; }
+#drop-zone { border: 2px dashed #007bff; padding: 40px; margin-bottom: 20px; border-radius: 5px; background: #e7f3ff; }
+button { background: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+button:hover { background: #0056b3; }
